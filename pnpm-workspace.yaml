@@ -319,3 +319,6 @@ minimumReleaseAgeExclude:
   - '@types/react@19.3.3'
   - '@types/node@26.6.10'
   - '@types/node@26.6.11'
+  - '@playwright/test@1.65.2'
+  - playwright-core@1.65.2
+  - playwright@1.65.2

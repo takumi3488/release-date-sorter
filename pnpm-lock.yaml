@@ -215,7 +215,7 @@ importers:
         version: 2.0.0
       '@farmfe/core':
         specifier: ^2.0.0
-        version: 2.0.1(@types/node@26.6.11)
+        version: 2.0.2(@types/node@26.6.11)
       '@farmfe/plugin-react':
         specifier: ^2.0.0
         version: 2.0.1
@@ -559,66 +559,66 @@ packages:
     engines: {node: ^18.0.0 || >=20.0.0}
     hasBin: true
 
-  '@farmfe/core-darwin-arm64@2.0.1':
-    resolution: {integrity: sha512-34WflDkBaBYtEu3ZmZfuACYhc17ayPGSNb+Rq4rut4KMbjWo3txkB5NABVNhDmK4kVrk1TGxINGb9teyhKVm1w==}
+  '@farmfe/core-darwin-arm64@2.0.2':
+    resolution: {integrity: sha512-EPsK0I5ucmxEQm2+RNN0npezuMj8BPNMlocUt2JkNmQSd4TkXjXcK4zaJyBKKHCxNFUTgSInBP4h5tv7CYObfw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@farmfe/core-darwin-x64@2.0.1':
-    resolution: {integrity: sha512-+RRo804IZshrtidGsyQap3uzM3FHqZ50HWsco6UTs6FfGP77Q1Q27MPzWjUjx5jMUWn27uNO+VfQZSyjcZmGNQ==}
+  '@farmfe/core-darwin-x64@2.0.2':
+    resolution: {integrity: sha512-y7wF+dB6zQxgdRDG3PALaGzjIhZCs+hcxOxe6G2WaTw1nkhdez5AjHVo5Mkm0NNcsKTuyGAWC04zZmO5JdF+Hw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@farmfe/core-linux-arm64-gnu@2.0.1':
-    resolution: {integrity: sha512-6vUgQPkJ+hufAVrAOzPcFLSorBnDi6WCedlJW1TwbJeJmeaNEaSVxIs/AFTaRfACyKQnixIBCruYlTgli/Yscw==}
+  '@farmfe/core-linux-arm64-gnu@2.0.2':
+    resolution: {integrity: sha512-gpil/Ivc5uloK/1iTTmH3xXrBlR0jdv4olPwRUOFtl2ZQLFs+v6SgHJs2dDoQgHs8w7aNmGYXxrUS7rUwNSoJg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@farmfe/core-linux-arm64-musl@2.0.1':
-    resolution: {integrity: sha512-rTDg+U03BprmFivclEyRavGRnfmGvIV9bKEb8pQL+WPrKiKjd+W1fjwi72e2zRlC6/UJ0D9LajhyYYC+JCDYsQ==}
+  '@farmfe/core-linux-arm64-musl@2.0.2':
+    resolution: {integrity: sha512-hDoiB7FioEN/ny+K86rGM4OzZ1KLasTKUlMwycILlOBCqXe/zjAHBWoDxfNtCffM5UMt2moYYUbQobEh4MCAyA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@farmfe/core-linux-x64-gnu@2.0.1':
-    resolution: {integrity: sha512-FItFxjqT9zRIYyxUQyo0mmNXvb5MwEfmzvUqR3f0fblp2zwJI0XuIuyFDJiUX4uIngsawMOGMwu6QiwS/IlcBg==}
+  '@farmfe/core-linux-x64-gnu@2.0.2':
+    resolution: {integrity: sha512-0p90nIr45ainylJMzug1udcSy4kYJGh/VNg0xBRTN4EyRctTzxxQFtCrdrpMio61M2p6A1+J+3Q60a1JYtgTFg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@farmfe/core-linux-x64-musl@2.0.1':
-    resolution: {integrity: sha512-lk+P4dYF4HRhsxMdCihQ3a4yK13pEm0rYb2lFXRD+FHnnd2iE64Jbga2wRQh+Oruhe7Ac3yVCoE1pwq3dtxlWA==}
+  '@farmfe/core-linux-x64-musl@2.0.2':
+    resolution: {integrity: sha512-quD6KaCo4Y3tHoFsV7B//SQG4TEuxpLyZk9wqPqouiKCncujDVTZ3IoAF6/uBSxMkRtn0wHzsZ5hnbnTPC0j3g==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@farmfe/core-win32-arm64-msvc@2.0.1':
-    resolution: {integrity: sha512-mPpOKy/T8TaMBLfcjxGAvs1dRtDtY6GPF/kRUVvXkcbPLP8Yowf2Jdz45LqJ7WDRwkUC5UZos5fDHh/67WpyBw==}
+  '@farmfe/core-win32-arm64-msvc@2.0.2':
+    resolution: {integrity: sha512-Ov0rNxeZhb17kM4UWoBBsvXgsLwBY6kVvyxUN6QGMUVpCZXdDBgbEYtQfAUtHFfvZzEmcENe95eE8RH76qZU+g==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@farmfe/core-win32-ia32-msvc@2.0.1':
-    resolution: {integrity: sha512-F0GQ61PlJRPhFnwKAX5eQQvtbMIqyEuOljjuFdMEuuj9t79nbwSER9nT+S3Vc5tDTKo/FyE3Izr5gYccpCmt7A==}
+  '@farmfe/core-win32-ia32-msvc@2.0.2':
+    resolution: {integrity: sha512-vKZG+JDib8YcFlh63urE1A4aJ8nDnEoHljSq3gsgLRBejlLdSsrNfVP0rPOXvg5nNOFCfVTBBmFbRcGMI19zbw==}
     engines: {node: '>= 10'}
     cpu: [ia32]
     os: [win32]
 
-  '@farmfe/core-win32-x64-msvc@2.0.1':
-    resolution: {integrity: sha512-SEkVipSMBSTwFGP353cRb7XhK0p6QMkQkpWPhIzf+sKL2BxdJwKp+hacNK/py6RgBuLzsd7oJREBbqHvBlyV4A==}
+  '@farmfe/core-win32-x64-msvc@2.0.2':
+    resolution: {integrity: sha512-Z3I3bhHojdzAIfr7cQKtKFOOZl2NLO/Qf5vKNQn8o9LTFyy9idnF3KLXwaFgUFvfonuHupf+/zdikiRxXeGBuA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
 
-  '@farmfe/core@2.0.1':
-    resolution: {integrity: sha512-0axy3P4oV+s0C5Bte5Iz4LnXyU13PwbqWoDCPAjw0iGAoMTUy3BeYLFyNcfyZuBEwyJXNqCbcejhpP0JblXwVg==}
+  '@farmfe/core@2.0.2':
+    resolution: {integrity: sha512-iZiWQOxshiaJm/S74ZK54Zn3YEOr8OZPGulHhfUFDeSf2JCo/VN/BOi4RbU4Sgx++hnDzqCDoChGdoLsCp7fNQ==}
     engines: {node: ^18.0.0 || >=20.0.0}
 
   '@farmfe/plugin-react-darwin-arm64@2.0.1':
@@ -1025,9 +1025,6 @@ packages:
 
   '@types/http-proxy@1.17.17':
     resolution: {integrity: sha512-ED6LB+Z1AVylNTu7hdzuBqOgMnvG/ld6wGCG8wFnAzKX5uyW2K3WD52v0gnLCTK/VLpXtKckgWuyScYK6cSPaw==}
-
-  '@types/node@26.6.10':
-    resolution: {integrity: sha512-WJuPHoGB8WNQuTksNF7SOQpnH02PXeDYz4iueWbBT6/hTWnShY5F3T/hoJA3fY9+uYReDZ7pyTKKx83jQa7aGg==}
 
   '@types/node@26.6.11':
     resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
@@ -1931,34 +1928,34 @@ snapshots:
     dependencies:
       cac: 6.7.14
 
-  '@farmfe/core-darwin-arm64@2.0.1':
+  '@farmfe/core-darwin-arm64@2.0.2':
     optional: true
 
-  '@farmfe/core-darwin-x64@2.0.1':
+  '@farmfe/core-darwin-x64@2.0.2':
     optional: true
 
-  '@farmfe/core-linux-arm64-gnu@2.0.1':
+  '@farmfe/core-linux-arm64-gnu@2.0.2':
     optional: true
 
-  '@farmfe/core-linux-arm64-musl@2.0.1':
+  '@farmfe/core-linux-arm64-musl@2.0.2':
     optional: true
 
-  '@farmfe/core-linux-x64-gnu@2.0.1':
+  '@farmfe/core-linux-x64-gnu@2.0.2':
     optional: true
 
-  '@farmfe/core-linux-x64-musl@2.0.1':
+  '@farmfe/core-linux-x64-musl@2.0.2':
     optional: true
 
-  '@farmfe/core-win32-arm64-msvc@2.0.1':
+  '@farmfe/core-win32-arm64-msvc@2.0.2':
     optional: true
 
-  '@farmfe/core-win32-ia32-msvc@2.0.1':
+  '@farmfe/core-win32-ia32-msvc@2.0.2':
     optional: true
 
-  '@farmfe/core-win32-x64-msvc@2.0.1':
+  '@farmfe/core-win32-x64-msvc@2.0.2':
     optional: true
 
-  '@farmfe/core@2.0.1(@types/node@26.6.11)':
+  '@farmfe/core@2.0.2(@types/node@26.6.11)':
     dependencies:
       '@farmfe/plugin-replace-dirname': 2.0.0
       '@farmfe/runtime': 2.0.0
@@ -1993,15 +1990,15 @@ snapshots:
       zod: 3.25.76
       zod-validation-error: 1.5.0(zod@3.25.76)
     optionalDependencies:
-      '@farmfe/core-darwin-arm64': 2.0.1
-      '@farmfe/core-darwin-x64': 2.0.1
-      '@farmfe/core-linux-arm64-gnu': 2.0.1
-      '@farmfe/core-linux-arm64-musl': 2.0.1
-      '@farmfe/core-linux-x64-gnu': 2.0.1
-      '@farmfe/core-linux-x64-musl': 2.0.1
-      '@farmfe/core-win32-arm64-msvc': 2.0.1
-      '@farmfe/core-win32-ia32-msvc': 2.0.1
-      '@farmfe/core-win32-x64-msvc': 2.0.1
+      '@farmfe/core-darwin-arm64': 2.0.2
+      '@farmfe/core-darwin-x64': 2.0.2
+      '@farmfe/core-linux-arm64-gnu': 2.0.2
+      '@farmfe/core-linux-arm64-musl': 2.0.2
+      '@farmfe/core-linux-x64-gnu': 2.0.2
+      '@farmfe/core-linux-x64-musl': 2.0.2
+      '@farmfe/core-win32-arm64-msvc': 2.0.2
+      '@farmfe/core-win32-ia32-msvc': 2.0.2
+      '@farmfe/core-win32-x64-msvc': 2.0.2
     transitivePeerDependencies:
       - '@types/node'
       - bufferutil
@@ -2307,17 +2304,13 @@ snapshots:
 
   '@types/connect@3.4.38':
     dependencies:
-      '@types/node': 26.6.10
+      '@types/node': 26.6.11
 
   '@types/estree@1.0.10': {}
 
   '@types/http-proxy@1.17.17':
     dependencies:
-      '@types/node': 26.6.10
-
-  '@types/node@26.6.10':
-    dependencies:
-      undici-types: 8.9.0
+      '@types/node': 26.6.11
 
   '@types/node@26.6.11':
     dependencies:
@@ -2341,7 +2334,7 @@ snapshots:
 
   '@types/ws@8.18.2':
     dependencies:
-      '@types/node': 26.6.10
+      '@types/node': 26.6.11
 
   anymatch@3.1.3:
     dependencies:

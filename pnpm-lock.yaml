@@ -218,7 +218,7 @@ importers:
         version: 2.0.1(@types/node@26.6.11)
       '@farmfe/plugin-react':
         specifier: ^2.0.0
-        version: 2.0.0
+        version: 2.0.1
       '@playwright/test':
         specifier: ^1.49.1
         version: 1.65.2
@@ -621,66 +621,66 @@ packages:
     resolution: {integrity: sha512-0axy3P4oV+s0C5Bte5Iz4LnXyU13PwbqWoDCPAjw0iGAoMTUy3BeYLFyNcfyZuBEwyJXNqCbcejhpP0JblXwVg==}
     engines: {node: ^18.0.0 || >=20.0.0}
 
-  '@farmfe/plugin-react-darwin-arm64@2.0.0':
-    resolution: {integrity: sha512-fyx43ecT4T4dXYI+f3GHB/GfIgMOkGaZaS+L9/PJnK4qV5iVJnRHUNY5vI1vLXXxtaFXp7jVAse9N7q20yW46Q==}
+  '@farmfe/plugin-react-darwin-arm64@2.0.1':
+    resolution: {integrity: sha512-IpiPW780YeP8YpOAT52e+cqluv342iQg2eXzQ5c/secVRWTSRj612o1Q0KBlK65JNbXqqVNmLqkSZmya0NxdCQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@farmfe/plugin-react-darwin-x64@2.0.0':
-    resolution: {integrity: sha512-yLDBES4hRM1LH/rw2OGbSd+zxCeuOpeO7YpNoFTcpc2dEu7mXQBpwEJyvDLBdRZU2/mlBXeWtEa6/AlGXG99BQ==}
+  '@farmfe/plugin-react-darwin-x64@2.0.1':
+    resolution: {integrity: sha512-DpPtI6/LjLgKM3AuWes4K+NoIo+LabNjxqUUzyfIavXcabhsiVXGH3sS/HU/Tv4pfS7NSAtcTopOC+Go+eSyZg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@farmfe/plugin-react-linux-arm64-gnu@2.0.0':
-    resolution: {integrity: sha512-Byo99+x5PoT3/tgd0wUzkshjV/EZjkNhhrK9IJBArPEiy9MIv/EeJCAMoItfZ9p2cEaH5J0ls+7WlidFwstDrQ==}
+  '@farmfe/plugin-react-linux-arm64-gnu@2.0.1':
+    resolution: {integrity: sha512-GY6w1OPkgRibJFMNSefEtAhJHX/Pn5NOPujg+a88ERqP9u1F5efPQDFw9a6ZtsUkPnfr5z09Eum3UBA4LkIsFQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@farmfe/plugin-react-linux-arm64-musl@2.0.0':
-    resolution: {integrity: sha512-t8tpUmKQyi6rumb26zXiAs1Y9xWr6JnGZSyisDcXAmaxy5rCqb0WYM9nMZh8lLu09g3U46pPHuZtgsFSyqUgVQ==}
+  '@farmfe/plugin-react-linux-arm64-musl@2.0.1':
+    resolution: {integrity: sha512-hggtwp5eJk3gGJinjnYCHRJyAlOM8w88/fGR0zd3AxbrPb/lPb8afCDTHZmTWGkXVl5/iknjnH+orQWcIleLHA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@farmfe/plugin-react-linux-x64-gnu@2.0.0':
-    resolution: {integrity: sha512-PZI9aQCtgl3k6HpdAUNArguNG75R/+QPaFR2itcGDXeRlOOGIjNS+jkj0Gpza/N42cAmhNRfJ7Xhdz8kWdpENg==}
+  '@farmfe/plugin-react-linux-x64-gnu@2.0.1':
+    resolution: {integrity: sha512-XTs6cjtAbSg8gVD8m/WZ2XldaAjyXSaETQXloLTm7l8b365e7Y446MoQm/if7maTGSmdYaKDvVJv4lbBAYSQWw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@farmfe/plugin-react-linux-x64-musl@2.0.0':
-    resolution: {integrity: sha512-KnevbZ12x7PJCth44rZwtw+GNPf8pz68p7iqf9C3gmEYgaYBdikmOmQCDz8XESBS+ZNJ9rHQhbm0iFxmbnPchg==}
+  '@farmfe/plugin-react-linux-x64-musl@2.0.1':
+    resolution: {integrity: sha512-ZVPfmVT6KcuIZ1uiOLmXS+9gBUBmm4Mg96urKasMDK6k9WT18f7FBnz3+kEXVAdvqn3AVGHnWx4E2gBNl/zmrA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@farmfe/plugin-react-win32-arm64-msvc@2.0.0':
-    resolution: {integrity: sha512-avOD78+fNyJ4nSJniD923FvvkPsy3jdKEsEXns0IM32gopQ13bm16HkIrz6/9IUBtcGxqsjxYtrsXAUVo/kkhA==}
+  '@farmfe/plugin-react-win32-arm64-msvc@2.0.1':
+    resolution: {integrity: sha512-ym1QXuAr1sNyPd5eXv1aAn0z4GWsRfXdFnYzNp8+OAyfzNv8cFdCi1lGAaMcR1i62u6GhnyDE5hQwyg1I54C7A==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@farmfe/plugin-react-win32-ia32-msvc@2.0.0':
-    resolution: {integrity: sha512-rIQFhl1G0Gzngy7DymhAbmvu14Zpnt+AEoYupXwXcaQI+ZTvfX5PnEFd1i2oIo8J9Qxk2Y/41p0sKk67h2NISA==}
+  '@farmfe/plugin-react-win32-ia32-msvc@2.0.1':
+    resolution: {integrity: sha512-n4B3f6Yjxsrd+VoXGgzCHitIzLpC7jQmvyv3WTZ2K7C1DHmCeh4xK8WQzx2LugHJW8dItYqZV3GoUkWraPbABA==}
     engines: {node: '>= 10'}
     cpu: [ia32]
     os: [win32]
 
-  '@farmfe/plugin-react-win32-x64-msvc@2.0.0':
-    resolution: {integrity: sha512-rM15zMhlXKhnl5pbbeannbOa4npqXQPcOWicVjVCnRtIamPjetaTWPj1Z2mnCSFADKK2bn8QyDZDtI6ewHU7vQ==}
+  '@farmfe/plugin-react-win32-x64-msvc@2.0.1':
+    resolution: {integrity: sha512-9xYNJsHsrwChx/5MpEcp0G8Qbk/q652EycfTuF5ei10RqqmHs/b2LnkUL39mW+CUbT/EuzgwQT1n5h+H6QHSXA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
 
-  '@farmfe/plugin-react@2.0.0':
-    resolution: {integrity: sha512-WwoiVK3GxX5fGi3XdVIS50iTLT3NEIzJS8mW9k1SFXCUY29HUqfISwVu6HLFnG7K63bB5IWfHzfaiJJdQQnotg==}
+  '@farmfe/plugin-react@2.0.1':
+    resolution: {integrity: sha512-u7cdr6cfy4nUSFKhGQr9hIkVZGsG3xgaj1BScGmfCS8EBlqqWN0ovyl2TT06Zp/VSLPQcP32kGlGztAZP3ODhA==}
 
   '@farmfe/plugin-replace-dirname-darwin-arm64@2.0.0':
     resolution: {integrity: sha512-lkafJbNm8/JKN4UAz1vgUqf2V/t3ARHD2DV06GBuxpCl750JHH8Ua4ZTSVC2Re9JlX+e0DXQbh9x9ncZ0SPPcA==}
@@ -2015,44 +2015,44 @@ snapshots:
       - terser
       - utf-8-validate
 
-  '@farmfe/plugin-react-darwin-arm64@2.0.0':
+  '@farmfe/plugin-react-darwin-arm64@2.0.1':
     optional: true
 
-  '@farmfe/plugin-react-darwin-x64@2.0.0':
+  '@farmfe/plugin-react-darwin-x64@2.0.1':
     optional: true
 
-  '@farmfe/plugin-react-linux-arm64-gnu@2.0.0':
+  '@farmfe/plugin-react-linux-arm64-gnu@2.0.1':
     optional: true
 
-  '@farmfe/plugin-react-linux-arm64-musl@2.0.0':
+  '@farmfe/plugin-react-linux-arm64-musl@2.0.1':
     optional: true
 
-  '@farmfe/plugin-react-linux-x64-gnu@2.0.0':
+  '@farmfe/plugin-react-linux-x64-gnu@2.0.1':
     optional: true
 
-  '@farmfe/plugin-react-linux-x64-musl@2.0.0':
+  '@farmfe/plugin-react-linux-x64-musl@2.0.1':
     optional: true
 
-  '@farmfe/plugin-react-win32-arm64-msvc@2.0.0':
+  '@farmfe/plugin-react-win32-arm64-msvc@2.0.1':
     optional: true
 
-  '@farmfe/plugin-react-win32-ia32-msvc@2.0.0':
+  '@farmfe/plugin-react-win32-ia32-msvc@2.0.1':
     optional: true
 
-  '@farmfe/plugin-react-win32-x64-msvc@2.0.0':
+  '@farmfe/plugin-react-win32-x64-msvc@2.0.1':
     optional: true
 
-  '@farmfe/plugin-react@2.0.0':
+  '@farmfe/plugin-react@2.0.1':
     optionalDependencies:
-      '@farmfe/plugin-react-darwin-arm64': 2.0.0
-      '@farmfe/plugin-react-darwin-x64': 2.0.0
-      '@farmfe/plugin-react-linux-arm64-gnu': 2.0.0
-      '@farmfe/plugin-react-linux-arm64-musl': 2.0.0
-      '@farmfe/plugin-react-linux-x64-gnu': 2.0.0
-      '@farmfe/plugin-react-linux-x64-musl': 2.0.0
-      '@farmfe/plugin-react-win32-arm64-msvc': 2.0.0
-      '@farmfe/plugin-react-win32-ia32-msvc': 2.0.0
-      '@farmfe/plugin-react-win32-x64-msvc': 2.0.0
+      '@farmfe/plugin-react-darwin-arm64': 2.0.1
+      '@farmfe/plugin-react-darwin-x64': 2.0.1
+      '@farmfe/plugin-react-linux-arm64-gnu': 2.0.1
+      '@farmfe/plugin-react-linux-arm64-musl': 2.0.1
+      '@farmfe/plugin-react-linux-x64-gnu': 2.0.1
+      '@farmfe/plugin-react-linux-x64-musl': 2.0.1
+      '@farmfe/plugin-react-win32-arm64-msvc': 2.0.1
+      '@farmfe/plugin-react-win32-ia32-msvc': 2.0.1
+      '@farmfe/plugin-react-win32-x64-msvc': 2.0.1
 
   '@farmfe/plugin-replace-dirname-darwin-arm64@2.0.0':
     optional: true

@@ -215,7 +215,7 @@ importers:
         version: 2.0.0
       '@farmfe/core':
         specifier: ^2.0.0
-        version: 2.0.2(@types/node@26.6.11)
+        version: 2.0.2(@types/node@26.6.12)
       '@farmfe/plugin-react':
         specifier: ^2.0.0
         version: 2.0.1
@@ -224,7 +224,7 @@ importers:
         version: 1.65.2
       '@types/node':
         specifier: ^26.0.0
-        version: 26.6.11
+        version: 26.6.12
       '@types/react':
         specifier: ^19.0.2
         version: 19.3.3
@@ -1028,6 +1028,9 @@ packages:
 
   '@types/node@26.6.11':
     resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/parse-json@4.0.2':
     resolution: {integrity: sha512-dISoDXWWQwUquiKsyZ4Ng+HX2KsPL7LyHKHQwgGFEA3IaKac4Obd+h2a/a6waisAoepJlBcx9paWqjA8/HVjCw==}
@@ -1955,7 +1958,7 @@ snapshots:
   '@farmfe/core-win32-x64-msvc@2.0.2':
     optional: true
 
-  '@farmfe/core@2.0.2(@types/node@26.6.11)':
+  '@farmfe/core@2.0.2(@types/node@26.6.12)':
     dependencies:
       '@farmfe/plugin-replace-dirname': 2.0.0
       '@farmfe/runtime': 2.0.0
@@ -1985,7 +1988,7 @@ snapshots:
       open: 10.1.0
       rollup: 3.30.0
       sirv: 3.0.2
-      vite: 5.4.21(@types/node@26.6.11)
+      vite: 5.4.21(@types/node@26.6.12)
       ws: 8.22.2
       zod: 3.25.76
       zod-validation-error: 1.5.0(zod@3.25.76)
@@ -2313,6 +2316,10 @@ snapshots:
       '@types/node': 26.6.11
 
   '@types/node@26.6.11':
+    dependencies:
+      undici-types: 8.9.0
+
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -2854,13 +2861,13 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite@5.4.21(@types/node@26.6.11):
+  vite@5.4.21(@types/node@26.6.12):
     dependencies:
       esbuild: 0.21.5
       postcss: 8.5.32
       rollup: 4.68.2
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       fsevents: 2.3.3
 
   which@2.0.2:

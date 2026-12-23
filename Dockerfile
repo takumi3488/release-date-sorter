@@ -1,12 +1,8 @@
-FROM node:26-slim AS web
-ENV PNPM_HOME="/pnpm"
-ENV PATH="$PNPM_HOME:$PATH"
+FROM oven/bun:1.5.0@sha256:01967713f1169462f5d7a800801b3371a1061262bb44b9425a9049cee5d8eed8 AS web
 WORKDIR /app
-# Node.js 25+ no longer bundles corepack
-RUN npm install -g corepack && corepack enable
 COPY . /app
-RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install --frozen-lockfile
-RUN pnpm run build
+RUN --mount=type=cache,id=bun,target=/root/.bun/install/cache bun install --frozen-lockfile
+RUN bun run build
 
 FROM rust:1-bookworm AS server
 WORKDIR /usr/src/app

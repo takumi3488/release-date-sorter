@@ -5,15 +5,16 @@ tasks:
     env:
       FARM_BACKEND_ORIGIN: http://localhost:3000
     cmds:
-      - pnpm run dev
+      - bun run dev
 
   build:
     cmds:
-      - pnpm run build
+      - bun run build
 
   lint:
     cmds:
-      - pnpm run check:write
+      - bun run lint:fix
+      - bun run fmt
 
   kill:
     cmds:

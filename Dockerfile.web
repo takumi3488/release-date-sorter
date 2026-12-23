@@ -1,16 +1,11 @@
-FROM node:26-slim
-
-ENV PNPM_HOME="/pnpm"
-ENV PATH="$PNPM_HOME:$PATH"
+FROM oven/bun:1.5.0@sha256:01967713f1169462f5d7a800801b3371a1061262bb44b9425a9049cee5d8eed8
 
 RUN apt-get update && apt-get install -y curl
-# Node.js 25+ no longer bundles corepack
-RUN npm install -g corepack && corepack enable
 COPY . /app
 
 WORKDIR /app
 
-RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install
-RUN pnpm exec playwright install --with-deps
+RUN --mount=type=cache,id=bun,target=/root/.bun/install/cache bun install --frozen-lockfile
+RUN bunx playwright install --with-deps
 
-CMD ["pnpm", "run", "dev"]
+CMD ["bun", "run", "dev"]

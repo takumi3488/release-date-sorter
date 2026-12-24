@@ -2,9 +2,11 @@ mod config;
 mod domain;
 mod handler;
 mod persistence;
+mod telemetry;
 mod usecase;
 use anyhow::Result;
 use axum::{
+    middleware,
     routing::{get, post},
     Router,
 };
@@ -44,7 +46,11 @@ async fn main() -> Result<()> {
 
     let listener = tokio::net::TcpListener::bind("0.0.0.0:3000").await?;
     let config = Config::load().await?;
-    let app = app(config);
+    let mut app = app(config);
+    if let Some(provider) = telemetry::init() {
+        app = app.layer(middleware::from_fn(telemetry::http_span));
+        telemetry::flush_on_signal(provider)?;
+    }
     axum::serve(listener, app).await?;
     Ok(())
 }

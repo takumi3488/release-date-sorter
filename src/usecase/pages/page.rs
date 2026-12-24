@@ -1,9 +1,12 @@
 use anyhow::Result;
 use scraper::Html;
 
-use crate::domain::{
-    entity::{series::Series, volume::NewVolume},
-    repository::{series::SeriesRepositoryTrait, volume::VolumeRepositoryTrait},
+use crate::{
+    domain::{
+        entity::{series::Series, volume::NewVolume},
+        repository::{series::SeriesRepositoryTrait, volume::VolumeRepositoryTrait},
+    },
+    telemetry,
 };
 
 pub trait Page<T> {
@@ -36,9 +39,14 @@ pub trait Page<T> {
     ) -> Result<Series> {
         let html = Self::get_html_from_url().await?;
         let volumes = Self::get_volumes(html);
+        telemetry::count_scraped(volumes.len());
         let series = series_repository.find_by_id(&Self::get_id()).await?;
         for volume in &volumes {
-            if volume_repository.insert(volume).await.is_err_and(|e| {
+            let inserted = volume_repository.insert(volume).await;
+            if inserted.is_ok() {
+                telemetry::count_inserted();
+            }
+            if inserted.is_err_and(|e| {
                 !e.to_string()
                     .contains("duplicate key value violates unique constraint")
             }) {

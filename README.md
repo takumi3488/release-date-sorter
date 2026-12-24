@@ -22,3 +22,12 @@ Rust (Axum) でゆるいクリーンアーキテクチャ風で構成してい�
 - handler（ルーターに渡すやつ）
 - usecase（ビジネスロジック）
 - domain（ドメインモデルとかリポジトリのインタフェースとか）
+
+## OpenTelemetry
+
+`OTEL_EXPORTER_OTLP_ENDPOINT` を設定すると、トレースを OTLP/gRPC で送ります（例: `http://host:4317`。`https` には未対応）。未設定なら何も送りません。
+
+- `OTEL_EXPORTER_OTLP_HEADERS`: 認証などのヘッダー
+- `OTEL_SERVICE_NAME`: サービス名（既定値 `release-date-sorter`）
+
+span は HTTP リクエストごと（method、ルートの型、status）と、クロール1回ごと（シリーズの成否と巻の件数）です。URI、ヘッダー、本文、エラーメッセージは送りません。

@@ -11,7 +11,7 @@ use crate::{
     usecase::series::SeriesUseCase,
 };
 
-#[tracing::instrument]
+#[tracing::instrument(skip_all)]
 pub async fn get_series(State(config): State<Config>) -> impl IntoResponse {
     let series_repository = SeriesRepository::new(&config.db_pool);
     let volume_repository = VolumeRepository::new(&config.db_pool);
@@ -29,7 +29,7 @@ pub async fn get_series(State(config): State<Config>) -> impl IntoResponse {
     }
 }
 
-#[tracing::instrument]
+#[tracing::instrument(skip_all)]
 pub async fn get_series_by_id(
     State(config): State<Config>,
     Path(id): Path<String>,
